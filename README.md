@@ -36,6 +36,7 @@ Escolher o que comer entre milhares de opções é cansativo. O **Dado da Fome**
 - **Resultado com festa**: a face sorteada brilha, há uma onda de choque, confete e uma tela de resultado animada.
 - **Visual de pedra escura**: textura procedural gerada com SVG, com inscrições em branco e emojis coloridos.
 - **Zero dependências, zero build, zero banco de dados**: tudo é HTML, CSS e JavaScript puro.
+- **PWA instalável**: funciona offline e pode ser instalado na tela inicial do celular ou do computador.
 - **Responsivo**: funciona no desktop e no celular, com suporte a toque.
 
 ## 🛠️ Personalize as comidas
@@ -77,7 +78,10 @@ open index.html   # macOS (ou dê duplo clique no arquivo)
 ├── index.html   estrutura da página
 ├── style.css    visual, materiais e animações
 ├── config.js    lista de comidas (edite aqui)
-└── app.js       dado 3D, física do giro, arrastar, confete
+├── app.js       dado 3D, física do giro, arrastar, confete
+├── manifest.webmanifest   dados do app instalável (PWA)
+├── sw.js        service worker (modo offline)
+└── icons/       ícones do app
 ```
 
 ---
