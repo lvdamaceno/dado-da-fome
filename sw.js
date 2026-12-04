@@ -1,8 +1,8 @@
 // Service worker: guarda o app para funcionar offline.
 // Troque o número da versão ao publicar mudanças para atualizar o cache.
-const CACHE = 'dado-da-fome-v1';
+const CACHE = 'dado-da-fome-v2';
 const ASSETS = ['./', 'index.html', 'style.css', 'config.js', 'app.js',
-  'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png'];
+  'manifest.webmanifest', 'icons/icon-192.png', 'icons/favicon.svg', 'icons/favicon-32.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png'];
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(ASSETS)).then(() => self.skipWaiting()));
