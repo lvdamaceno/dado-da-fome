@@ -1,0 +1,36 @@
+{
+  "opcoes": [
+    { "nome": "Árabe",         "emoji": "🧆" },
+    { "nome": "Churrasco",     "emoji": "🥩" },
+    { "nome": "Chinês",        "emoji": "🥡" },
+    { "nome": "Japonês",       "emoji": "🍣" },
+    { "nome": "Sanduíche",     "emoji": "🥪" },
+    { "nome": "Macarrão",      "emoji": "🍝" },
+    { "nome": "Pizza",         "emoji": "🍕" },
+    { "nome": "Hambúrguer",    "emoji": "🍔" },
+    { "nome": "Mexicana",      "emoji": "🌮" },
+    { "nome": "Marmita",       "emoji": "🍛" },
+    { "nome": "Açaí",          "emoji": "🍇" },
+    { "nome": "Salada",        "emoji": "🥗" },
+    { "nome": "Pastel",        "emoji": "🥟" },
+    { "nome": "Frango frito",  "emoji": "🍗" },
+    { "nome": "Hot dog",       "emoji": "🌭" },
+    { "nome": "Coreana",       "emoji": "🍜" },
+    { "nome": "Frutos do mar", "emoji": "🦐" },
+    { "nome": "Doces",         "emoji": "🍰" },
+    { "nome": "Poke",          "emoji": "🥣" },
+    { "nome": "Vegano",        "emoji": "🥦" }
+  ],
+
+  "duracaoGiro": 4200,
+
+  "repositorio": "https://github.com/lvdamaceno/dado-da-fome",
+
+  "apoio": {
+    "titulo": "Gostou? Me paga uma marmita! 🍛",
+    "texto": "O dado é de graça, mas a fome do programador não é. Se te ajudou a decidir o que comer, manda uma marmita (ou um pastel) pra equipe de desenvolvimento.",
+    "botao": "Me paga uma marmita",
+    "pix": "",
+    "link": ""
+  }
+}
