@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#e6dccd">
+  <title>Dado da Fome 🎲</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="bg" aria-hidden="true"><i></i><i></i><i></i></div>
+
+  <main class="stage" id="stage" role="button" tabindex="0"
+        aria-label="Dado de comidas. Clique para sortear o que comer">
+    <div class="shadow" id="shadow"></div>
+    <div class="die" id="die"></div>
+  </main>
+
+  <p class="hint" id="hint">Toque para sortear · arraste para girar</p>
+
+  <section class="result" id="result" aria-live="polite" aria-hidden="true">
+    <div class="card">
+      <div class="emoji" id="rEmoji"></div>
+      <p class="kicker">Hoje é dia de</p>
+      <h2 id="rName"></h2>
+      <button id="again" type="button">Girar de novo</button>
+    </div>
+  </section>
+
+  <button class="menu-btn" id="menuBtn" type="button" aria-label="Ver opções do dado" aria-expanded="false" aria-controls="optList">
+    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+  </button>
+  <aside class="opt-list" id="optList" aria-hidden="true">
+    <h3>Opções do dado</h3>
+    <ul id="optItems"></ul>
+  </aside>
+
+  <canvas id="fx" aria-hidden="true"></canvas>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
