@@ -72,10 +72,11 @@ Outras configurações no mesmo arquivo:
 | Campo | Para que serve |
 |---|---|
 | `duracaoGiro` | Duração do giro, em milissegundos |
+| `naoRepetirUltima` | `true` (padrão): nunca sai a mesma opção duas vezes seguidas. `false`: sorteio puro. Com 2 opções (moeda) é ignorado |
 | `repositorio` | Link do botão do GitHub (deixe `""` para esconder o botão) |
 | `apoio` | Botão "Me paga uma marmita" (veja abaixo) |
 
-> 💡 O sorteio é uniforme: toda opção tem a mesma chance, independentemente do formato do dado.
+> 💡 O sorteio é uniforme: toda opção tem a mesma chance, independentemente do formato do dado. Por padrão a opção que acabou de sair fica de fora do próximo giro (`naoRepetirUltima`).
 
 ## 🍛 Botão "Me paga uma marmita"
 

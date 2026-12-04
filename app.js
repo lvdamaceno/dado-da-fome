@@ -315,7 +315,10 @@
       hint.classList.add('off');
       faces.forEach((f) => f.el.classList.remove('win'));
 
-      winner = labeled[Math.floor(Math.random() * labeled.length)];
+      // não repete a última face (exceto moeda, onde só há 2 opções)
+      const noRepeat = cfg.naoRepetirUltima !== false && labeled.length > 2 && winner;
+      const pool = noRepeat ? labeled.filter((f) => f !== winner) : labeled;
+      winner = pool[Math.floor(Math.random() * pool.length)];
       const qFinal = qnorm(matq([...winner.xA, ...winner.yA, ...winner.n]));
       let qd = qmul(qFinal, qconj(q));
       if (qd[3] < 0) qd = qd.map((v) => -v);

@@ -24,6 +24,8 @@
 
   "duracaoGiro": 4200,
 
+  "naoRepetirUltima": true,
+
   "repositorio": "https://github.com/lvdamaceno/dado-da-fome",
 
   "apoio": {
