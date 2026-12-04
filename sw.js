@@ -1,6 +1,6 @@
 // Service worker: guarda o app para funcionar offline.
 // Troque o número da versão ao publicar mudanças para atualizar o cache.
-const CACHE = 'dado-da-fome-v3';
+const CACHE = 'dado-da-fome-v4';
 const ASSETS = ['./', 'index.html', 'style.css', 'config.json', 'app.js',
   'manifest.webmanifest', 'icons/icon-192.png', 'icons/favicon.svg', 'icons/favicon-32.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png'];
 
